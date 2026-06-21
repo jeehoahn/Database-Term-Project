@@ -1,0 +1,760 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dineug/erd-editor/main/json-schema/schema.json",
+  "version": "3.0.0",
+  "settings": {
+    "width": 2000,
+    "height": 2000,
+    "scrollTop": 0,
+    "scrollLeft": -6,
+    "zoomLevel": 1,
+    "show": 431,
+    "database": 4,
+    "databaseName": "",
+    "canvasType": "ERD",
+    "language": 1,
+    "tableNameCase": 4,
+    "columnNameCase": 2,
+    "bracketType": 1,
+    "relationshipDataTypeSync": true,
+    "relationshipOptimization": false,
+    "columnOrder": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "maxWidthComment": -1,
+    "ignoreSaveSettings": 0
+  },
+  "doc": {
+    "tableIds": [
+      "Ce-vSbIDl96nql1Yvdk5z",
+      "z7U4uSqp_0jH7AnCH2tY0",
+      "N3MzrOG6yq0233DhSp0rh"
+    ],
+    "relationshipIds": [
+      "yf5k_W9k_LpMvzFTsUaV5",
+      "n4zyKlR3slNHW9zURSSXo"
+    ],
+    "indexIds": [],
+    "memoIds": []
+  },
+  "collections": {
+    "tableEntities": {
+      "dhsG1iqh5sDoJkc9HXWr-": {
+        "id": "dhsG1iqh5sDoJkc9HXWr-",
+        "name": "",
+        "comment": "",
+        "columnIds": [],
+        "seqColumnIds": [],
+        "ui": {
+          "x": 202,
+          "y": 100,
+          "zIndex": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1782024783822,
+          "createAt": 1782024781793
+        }
+      },
+      "Ce-vSbIDl96nql1Yvdk5z": {
+        "id": "Ce-vSbIDl96nql1Yvdk5z",
+        "name": "Pokemon",
+        "comment": "Entity",
+        "columnIds": [
+          "PXvXwlak6LWOEFifZQcs2",
+          "GvtLlM21CAHJ1-U1UmXTU",
+          "Jwx-W95GGIqTyODbzhTrg",
+          "FNbt2QBkqyv0v1toBF-p0"
+        ],
+        "seqColumnIds": [
+          "PXvXwlak6LWOEFifZQcs2",
+          "GvtLlM21CAHJ1-U1UmXTU",
+          "Jwx-W95GGIqTyODbzhTrg",
+          "TlazPbrtq4EiJM82U_GSy",
+          "FNbt2QBkqyv0v1toBF-p0"
+        ],
+        "ui": {
+          "x": 186,
+          "y": 194,
+          "zIndex": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1782025434849,
+          "createAt": 1782024789031
+        }
+      },
+      "z7U4uSqp_0jH7AnCH2tY0": {
+        "id": "z7U4uSqp_0jH7AnCH2tY0",
+        "name": "Trainer",
+        "comment": "Entity",
+        "columnIds": [
+          "PR2iR_5FdaZbCeHurIefN",
+          "DwddZsYK6n4BX1MhFHLkP",
+          "xyYPWvLeARH9aOsG8U7Pf",
+          "3_QrwWvZ3Pc_I-NhpY8Lz"
+        ],
+        "seqColumnIds": [
+          "PR2iR_5FdaZbCeHurIefN",
+          "DwddZsYK6n4BX1MhFHLkP",
+          "xyYPWvLeARH9aOsG8U7Pf",
+          "3_QrwWvZ3Pc_I-NhpY8Lz",
+          "HCwLy1zaDF7BnNUSlZ-yt",
+          "W6AtWV-s1LQ4mMh4O21FH"
+        ],
+        "ui": {
+          "x": 706,
+          "y": 194,
+          "zIndex": 71,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1782025432998,
+          "createAt": 1782024968000
+        }
+      },
+      "XYJh9hOfp_MvGCw9jaxeJ": {
+        "id": "XYJh9hOfp_MvGCw9jaxeJ",
+        "name": "",
+        "comment": "",
+        "columnIds": [],
+        "seqColumnIds": [],
+        "ui": {
+          "x": -79,
+          "y": 162,
+          "zIndex": 97,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1782025103696,
+          "createAt": 1782025101926
+        }
+      },
+      "N3MzrOG6yq0233DhSp0rh": {
+        "id": "N3MzrOG6yq0233DhSp0rh",
+        "name": "TrainerPokemon",
+        "comment": "Relation ",
+        "columnIds": [
+          "1T9bhOiXoLL4InMYMuewg",
+          "mzbHQF7iMYw0vFLlD1g3q"
+        ],
+        "seqColumnIds": [
+          "HV2efn4eyRfxuHuZgNdgr",
+          "YKY1LquRpjoG8JTP684eE",
+          "3PcPprRs4mUAY9C8mNN7g",
+          "qUcSGrorXKrEk9_ph0MkR",
+          "1T9bhOiXoLL4InMYMuewg",
+          "mzbHQF7iMYw0vFLlD1g3q"
+        ],
+        "ui": {
+          "x": 445,
+          "y": 10,
+          "zIndex": 97,
+          "widthName": 87,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1782025426687,
+          "createAt": 1782025106515
+        }
+      },
+      "aC5e7rpIdnrpvdp0l0_g6": {
+        "id": "aC5e7rpIdnrpvdp0l0_g6",
+        "name": "",
+        "comment": "",
+        "columnIds": [],
+        "seqColumnIds": [],
+        "ui": {
+          "x": 205,
+          "y": 101,
+          "zIndex": 151,
+          "widthName": 60,
+          "widthComment": 60,
+          "color": ""
+        },
+        "meta": {
+          "updateAt": 1782025281148,
+          "createAt": 1782025281148
+        }
+      }
+    },
+    "tableColumnEntities": {
+      "PXvXwlak6LWOEFifZQcs2": {
+        "id": "PXvXwlak6LWOEFifZQcs2",
+        "tableId": "Ce-vSbIDl96nql1Yvdk5z",
+        "name": "Pokemon_ID",
+        "comment": "",
+        "dataType": "int",
+        "default": "포켓몬 고유번호",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 68,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 89
+        },
+        "meta": {
+          "updateAt": 1782024916928,
+          "createAt": 1782024853588
+        }
+      },
+      "GvtLlM21CAHJ1-U1UmXTU": {
+        "id": "GvtLlM21CAHJ1-U1UmXTU",
+        "tableId": "Ce-vSbIDl96nql1Yvdk5z",
+        "name": "Species",
+        "comment": "",
+        "dataType": "VARCHAR",
+        "default": "종족",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1782024947160,
+          "createAt": 1782024875130
+        }
+      },
+      "Jwx-W95GGIqTyODbzhTrg": {
+        "id": "Jwx-W95GGIqTyODbzhTrg",
+        "tableId": "Ce-vSbIDl96nql1Yvdk5z",
+        "name": "Level",
+        "comment": "",
+        "dataType": "int",
+        "default": "레벨",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1782024955712,
+          "createAt": 1782024875420
+        }
+      },
+      "TlazPbrtq4EiJM82U_GSy": {
+        "id": "TlazPbrtq4EiJM82U_GSy",
+        "tableId": "Ce-vSbIDl96nql1Yvdk5z",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1782024949306,
+          "createAt": 1782024949306
+        }
+      },
+      "PR2iR_5FdaZbCeHurIefN": {
+        "id": "PR2iR_5FdaZbCeHurIefN",
+        "tableId": "z7U4uSqp_0jH7AnCH2tY0",
+        "name": "Trainer_ID",
+        "comment": "",
+        "dataType": "int",
+        "default": "트레이너 고유번호",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 101
+        },
+        "meta": {
+          "updateAt": 1782025114097,
+          "createAt": 1782024982338
+        }
+      },
+      "DwddZsYK6n4BX1MhFHLkP": {
+        "id": "DwddZsYK6n4BX1MhFHLkP",
+        "tableId": "z7U4uSqp_0jH7AnCH2tY0",
+        "name": "Name",
+        "comment": "",
+        "dataType": "varchar",
+        "default": "이름",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1782025021152,
+          "createAt": 1782025013385
+        }
+      },
+      "xyYPWvLeARH9aOsG8U7Pf": {
+        "id": "xyYPWvLeARH9aOsG8U7Pf",
+        "tableId": "z7U4uSqp_0jH7AnCH2tY0",
+        "name": "Residence",
+        "comment": "",
+        "dataType": "varchar",
+        "default": "대결 장소",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1782025079180,
+          "createAt": 1782025021594
+        }
+      },
+      "3_QrwWvZ3Pc_I-NhpY8Lz": {
+        "id": "3_QrwWvZ3Pc_I-NhpY8Lz",
+        "tableId": "z7U4uSqp_0jH7AnCH2tY0",
+        "name": "Type",
+        "comment": "",
+        "dataType": "varchar",
+        "default": "타입",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1782025086765,
+          "createAt": 1782025079711
+        }
+      },
+      "HCwLy1zaDF7BnNUSlZ-yt": {
+        "id": "HCwLy1zaDF7BnNUSlZ-yt",
+        "tableId": "z7U4uSqp_0jH7AnCH2tY0",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 0,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1782025089523,
+          "createAt": 1782025089523
+        }
+      },
+      "HV2efn4eyRfxuHuZgNdgr": {
+        "id": "HV2efn4eyRfxuHuZgNdgr",
+        "tableId": "N3MzrOG6yq0233DhSp0rh",
+        "name": "Pokemon_ID",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 68,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1782025168279,
+          "createAt": 1782025151618
+        }
+      },
+      "YKY1LquRpjoG8JTP684eE": {
+        "id": "YKY1LquRpjoG8JTP684eE",
+        "tableId": "N3MzrOG6yq0233DhSp0rh",
+        "name": "Pokemon_ID",
+        "comment": "",
+        "dataType": "int",
+        "default": "포켓몬 고유번호",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 68,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 89
+        },
+        "meta": {
+          "updateAt": 1782025177922,
+          "createAt": 1782025177922
+        }
+      },
+      "3PcPprRs4mUAY9C8mNN7g": {
+        "id": "3PcPprRs4mUAY9C8mNN7g",
+        "tableId": "N3MzrOG6yq0233DhSp0rh",
+        "name": "Trainer_ID",
+        "comment": "",
+        "dataType": "int",
+        "default": "트레이너 고유번호",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 101
+        },
+        "meta": {
+          "updateAt": 1782025185741,
+          "createAt": 1782025185741
+        }
+      },
+      "qUcSGrorXKrEk9_ph0MkR": {
+        "id": "qUcSGrorXKrEk9_ph0MkR",
+        "tableId": "N3MzrOG6yq0233DhSp0rh",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 10,
+        "ui": {
+          "keys": 1,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1782025223086,
+          "createAt": 1782025223086
+        }
+      },
+      "W6AtWV-s1LQ4mMh4O21FH": {
+        "id": "W6AtWV-s1LQ4mMh4O21FH",
+        "tableId": "z7U4uSqp_0jH7AnCH2tY0",
+        "name": "",
+        "comment": "",
+        "dataType": "",
+        "default": "",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 60
+        },
+        "meta": {
+          "updateAt": 1782025223717,
+          "createAt": 1782025223717
+        }
+      },
+      "1T9bhOiXoLL4InMYMuewg": {
+        "id": "1T9bhOiXoLL4InMYMuewg",
+        "tableId": "N3MzrOG6yq0233DhSp0rh",
+        "name": "Trainer_ID",
+        "comment": "",
+        "dataType": "int",
+        "default": "트레이너 고유번호",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 101
+        },
+        "meta": {
+          "updateAt": 1782025269168,
+          "createAt": 1782025269167
+        }
+      },
+      "mzbHQF7iMYw0vFLlD1g3q": {
+        "id": "mzbHQF7iMYw0vFLlD1g3q",
+        "tableId": "N3MzrOG6yq0233DhSp0rh",
+        "name": "Pokemon_ID",
+        "comment": "",
+        "dataType": "int",
+        "default": "포켓몬 고유번호",
+        "options": 8,
+        "ui": {
+          "keys": 2,
+          "widthName": 68,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 89
+        },
+        "meta": {
+          "updateAt": 1782025275089,
+          "createAt": 1782025275088
+        }
+      },
+      "FNbt2QBkqyv0v1toBF-p0": {
+        "id": "FNbt2QBkqyv0v1toBF-p0",
+        "tableId": "Ce-vSbIDl96nql1Yvdk5z",
+        "name": "Trainer_ID",
+        "comment": "",
+        "dataType": "int",
+        "default": "트레이너 고유번호",
+        "options": 8,
+        "ui": {
+          "keys": 0,
+          "widthName": 60,
+          "widthComment": 60,
+          "widthDataType": 60,
+          "widthDefault": 101
+        },
+        "meta": {
+          "updateAt": 1782025294690,
+          "createAt": 1782025294690
+        }
+      }
+    },
+    "relationshipEntities": {
+      "6UZy4hD_15teO-0V7D2LH": {
+        "id": "6UZy4hD_15teO-0V7D2LH",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "Ce-vSbIDl96nql1Yvdk5z",
+          "columnIds": [
+            "PXvXwlak6LWOEFifZQcs2"
+          ],
+          "x": 373,
+          "y": 203,
+          "direction": 4
+        },
+        "end": {
+          "tableId": "N3MzrOG6yq0233DhSp0rh",
+          "columnIds": [
+            "YKY1LquRpjoG8JTP684eE"
+          ],
+          "x": 423,
+          "y": 68,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1782025177922,
+          "createAt": 1782025177922
+        }
+      },
+      "uqwDCwNV5NELRaB9QopO3": {
+        "id": "uqwDCwNV5NELRaB9QopO3",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "z7U4uSqp_0jH7AnCH2tY0",
+          "columnIds": [
+            "PR2iR_5FdaZbCeHurIefN"
+          ],
+          "x": 888,
+          "y": 212,
+          "direction": 4
+        },
+        "end": {
+          "tableId": "N3MzrOG6yq0233DhSp0rh",
+          "columnIds": [
+            "3PcPprRs4mUAY9C8mNN7g"
+          ],
+          "x": 837,
+          "y": 68,
+          "direction": 2
+        },
+        "meta": {
+          "updateAt": 1782025185741,
+          "createAt": 1782025185741
+        }
+      },
+      "kyn4vEZO4rFC1BO2Ising": {
+        "id": "kyn4vEZO4rFC1BO2Ising",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "N3MzrOG6yq0233DhSp0rh",
+          "columnIds": [
+            "qUcSGrorXKrEk9_ph0MkR"
+          ],
+          "x": 837,
+          "y": 80,
+          "direction": 2
+        },
+        "end": {
+          "tableId": "z7U4uSqp_0jH7AnCH2tY0",
+          "columnIds": [
+            "W6AtWV-s1LQ4mMh4O21FH"
+          ],
+          "x": 884,
+          "y": 223,
+          "direction": 4
+        },
+        "meta": {
+          "updateAt": 1782025223717,
+          "createAt": 1782025223717
+        }
+      },
+      "yf5k_W9k_LpMvzFTsUaV5": {
+        "id": "yf5k_W9k_LpMvzFTsUaV5",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "z7U4uSqp_0jH7AnCH2tY0",
+          "columnIds": [
+            "PR2iR_5FdaZbCeHurIefN"
+          ],
+          "x": 909,
+          "y": 194,
+          "direction": 4
+        },
+        "end": {
+          "tableId": "N3MzrOG6yq0233DhSp0rh",
+          "columnIds": [
+            "1T9bhOiXoLL4InMYMuewg"
+          ],
+          "x": 859,
+          "y": 62,
+          "direction": 2
+        },
+        "meta": {
+          "updateAt": 1782025425107,
+          "createAt": 1782025269168
+        }
+      },
+      "n4zyKlR3slNHW9zURSSXo": {
+        "id": "n4zyKlR3slNHW9zURSSXo",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "Ce-vSbIDl96nql1Yvdk5z",
+          "columnIds": [
+            "PXvXwlak6LWOEFifZQcs2"
+          ],
+          "x": 393,
+          "y": 194,
+          "direction": 4
+        },
+        "end": {
+          "tableId": "N3MzrOG6yq0233DhSp0rh",
+          "columnIds": [
+            "mzbHQF7iMYw0vFLlD1g3q"
+          ],
+          "x": 445,
+          "y": 62,
+          "direction": 1
+        },
+        "meta": {
+          "updateAt": 1782025420836,
+          "createAt": 1782025275089
+        }
+      },
+      "6ioMtBxFuO_jVSkXVv0wc": {
+        "id": "6ioMtBxFuO_jVSkXVv0wc",
+        "identification": false,
+        "relationshipType": 16,
+        "startRelationshipType": 2,
+        "start": {
+          "tableId": "z7U4uSqp_0jH7AnCH2tY0",
+          "columnIds": [
+            "PR2iR_5FdaZbCeHurIefN"
+          ],
+          "x": 685,
+          "y": 288,
+          "direction": 1
+        },
+        "end": {
+          "tableId": "Ce-vSbIDl96nql1Yvdk5z",
+          "columnIds": [
+            "FNbt2QBkqyv0v1toBF-p0"
+          ],
+          "x": 486,
+          "y": 318,
+          "direction": 2
+        },
+        "meta": {
+          "updateAt": 1782025294690,
+          "createAt": 1782025294690
+        }
+      }
+    },
+    "indexEntities": {
+      "D98zYA4NA2V-SPG8YuJJs": {
+        "id": "D98zYA4NA2V-SPG8YuJJs",
+        "name": "",
+        "tableId": "Ce-vSbIDl96nql1Yvdk5z",
+        "indexColumnIds": [],
+        "seqIndexColumnIds": [],
+        "unique": false,
+        "meta": {
+          "updateAt": 1782024810754,
+          "createAt": 1782024810754
+        }
+      },
+      "WdJ3AlzxN9jbjUva5AfUI": {
+        "id": "WdJ3AlzxN9jbjUva5AfUI",
+        "name": "",
+        "tableId": "Ce-vSbIDl96nql1Yvdk5z",
+        "indexColumnIds": [],
+        "seqIndexColumnIds": [],
+        "unique": false,
+        "meta": {
+          "updateAt": 1782024811661,
+          "createAt": 1782024811661
+        }
+      },
+      "3HFlM77IKEvf2EQUsGxjm": {
+        "id": "3HFlM77IKEvf2EQUsGxjm",
+        "name": "",
+        "tableId": "Ce-vSbIDl96nql1Yvdk5z",
+        "indexColumnIds": [],
+        "seqIndexColumnIds": [],
+        "unique": false,
+        "meta": {
+          "updateAt": 1782024812692,
+          "createAt": 1782024812692
+        }
+      },
+      "mk9WDKkS7s5tfQt5Bhaeb": {
+        "id": "mk9WDKkS7s5tfQt5Bhaeb",
+        "name": "dsadas",
+        "tableId": "Ce-vSbIDl96nql1Yvdk5z",
+        "indexColumnIds": [],
+        "seqIndexColumnIds": [],
+        "unique": false,
+        "meta": {
+          "updateAt": 1782024840581,
+          "createAt": 1782024838044
+        }
+      }
+    },
+    "indexColumnEntities": {},
+    "memoEntities": {}
+  }
+}
